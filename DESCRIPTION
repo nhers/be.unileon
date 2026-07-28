@@ -1,0 +1,15 @@
+Package: be.unileon
+Title: Herramientas de Bioestadística y Epidemiología para la Universidad de León
+Version: 0.0.0.9000
+Authors@R: 
+    person("Natalia", "Hernandez-Segura", , "nhers@unileon.es", role = c("aut", "cre"))
+Description: Conjunto de funciones para el análisis estadístico básico 
+    (intervalos de confianza, pruebas de contraste de hipótesis, etc.) pensadas para 
+    el uso docente en Bioestadística y Epidemiología en la Universidad de León..
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.0.0
+Suggests: 
+    ggplot2,
+    reshape2
