@@ -13,3 +13,5 @@ Config/roxygen2/version: 8.0.0
 Suggests: 
     ggplot2,
     reshape2
+URL: https://github.com/nhers/be.unileon
+BugReports: https://github.com/nhers/be.unileon/issues
