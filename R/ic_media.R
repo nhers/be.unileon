@@ -1,4 +1,5 @@
 #' Intervalo de confianza para la media
+#'
 #' Calcula la media, la desviación estándar y el intervalo de confianza
 #' para la media de una variable numérica, usando el método t o z.
 #'
