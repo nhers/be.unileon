@@ -8,7 +8,7 @@ de la Universidad de León.
 
 ```r
 install.packages("devtools")
-devtools::install_github("tu_usuario/be.unileon")
+devtools::install_github("nhers/be.unileon")
 ```
 
 ## Funciones principales
